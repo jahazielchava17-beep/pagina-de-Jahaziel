@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <nav>
+        <h1>Mi Portafolio</h1>
+        <span class="frase-header">Explorando nuevas ideas ✦</span>
+    </nav>
+</header>
+
+<div id="menu-lateral">
+    <button id="menu-toggle">☰</button>
+
+    <div id="menu-opciones">
+        <button id="tema">☀️ Cambiar tema</button>
+        <button id="ir-terminal">⌨️ Terminal interactiva</button>
+        <div id="terminal-menu">
+    <h2>Terminal interactiva</h2>
+    <div id="terminal-salida">Bienvenido a mi terminal.</div>
+
+    <div class="terminal-entrada">
+        <span>visitor@portfolio:~$</span>
+        <input type="text" id="terminal-comando" placeholder="Escribí un comando...">
+        <button id="terminal-ejecutar">Ejecutar</button>
+    </div>
+</div>
+    </div>
+</div>
+
+    <main>
+
+<section id="inicio">
+
+    <span class="etiqueta">DESARROLLADOR EN FORMACIÓN</span>
+
+    <h1>Construyendo ideas,<br>línea por línea.</h1>
+
+    <p>
+        Soy Jahaziel. Me interesa la tecnología,
+        la programación y crear cosas nuevas.
+    </p>
+
+    <a href="#proyectos" class="boton">Ver mis proyectos</a>
+
+</section>
+
+<section id="sobre-mi">
+    <span class="etiqueta">CONOCIENDO AL DESARROLLADOR</span>
+    <div class="estado-desarrollador">
+    <span class="punto-activo"></span>
+    Disponible para aprender y crear
+</div>
+
+    <h2>Más que código, ideas.</h2>
+
+    <p>
+        Soy Jahaziel, un estudiante apasionado por la tecnología
+        y la programación. Actualmente estoy aprendiendo desarrollo
+        web y Python, experimentando con nuevas herramientas y
+        convirtiendo ideas en proyectos reales.
+    </p>
+
+    <p>
+        Mi objetivo es seguir aprendiendo, mejorar mis habilidades
+        y construir cosas que antes parecían imposibles.
+    </p>
+
+    <div class="sobre-mi-datos">
+    <div>
+        <strong>Actualmente aprendiendo</strong>
+        <span>JavaScript y Python</span>
+    </div>
+
+    <div>
+        <strong>Mi enfoque</strong>
+        <span>Desarrollo web</span>
+    </div>
+
+    <div>
+        <strong>Mi objetivo</strong>
+        <span>Crear proyectos reales</span>
+    </div>
+</div>
+</section>
+
+<section id="proyectos">
+
+    <h2>Mis proyectos</h2>
+
+    <p class="subtitulo">
+        Algunos de mis trabajos y experimentos de programación.
+    </p>
+
+    <div class="contenedor-proyectos">
+
+        <div class="proyecto">
+    <h3>Mini juego</h3>
+    <p>Un pequeño juego creado con Python.</p>
+
+   <a href="juego.html" class="boton-proyecto">Ver proyecto</a>
+</div>
+
+       <div class="proyecto">
+    <h3>Mini Quiz</h3>
+    <p>Un pequeño juego de preguntas y respuestas.</p>
+
+    <a href="quiz.html" class="boton-proyecto">Ver proyecto</a>
+</div>
+
+    </div>
+
+</section>
+
+<section id="habilidades">
+    <h2>Mis habilidades</h2>
+
+    <div class="contenedor-habilidades">
+
+        <div class="lista-habilidades">
+            <div class="habilidad">
+                <button onclick="mostrarInfo('html')">HTML</button>
+                <p>Estructura de páginas web</p>
+                <div class="barra"><div class="progreso html"></div></div>
+            </div>
+
+            <div class="habilidad">
+                <button onclick="mostrarInfo('css')">CSS</button>
+                <p>Diseño y estilos visuales</p>
+                <div class="barra"><div class="progreso css"></div></div>
+            </div>
+
+            <div class="habilidad">
+                <button onclick="mostrarInfo('javascript')">JavaScript</button>
+                <p>Interactividad y lógica web</p>
+                <div class="barra"><div class="progreso javascript"></div></div>
+            </div>
+
+            <div class="habilidad">
+                <button onclick="mostrarInfo('python')">Python</button>
+                <p>Programación y automatización</p>
+                <div class="barra"><div class="progreso python"></div></div>
+            </div>
+        </div>
+
+        <div class="panel-entorno">
+            <h3>Mi entorno de desarrollo</h3>
+            <p>💻 Visual Studio Code</p>
+            <p>🌐 Desarrollo web</p>
+            <p>🐍 Python</p>
+            <p>⚙️ Aprendizaje constante</p>
+        </div>
+
+    </div>
+
+    <p id="info-habilidad"></p>
+</section>
+
+
+        
+    </main>
+
+    <footer>
+    <p>Mi portafolio personal</p>
+    <p>Diseñado y desarrollado por Jahaziel.</p>
+    <span>Hecho con HTML, CSS y JavaScript ✦</span>
+    <div class="contacto-footer">
+        <div class="info-contacto">
+    <h3>Información de contacto</h3>
+    <p>✉️ Correo: Próximamente</p>
+    <p>📍 Ubicación: Honduras</p>
+</div>
+    <h3>¿Tenés alguna pregunta?</h3>
+    <p>Estoy abierto a escuchar tus ideas y responder tus dudas.</p>
+    <button id="abrir-contacto">Contactarme</button>
+</div>
+<div id="formulario-contacto">
+    <h3>Enviame tu pregunta</h3>
+
+    <input type="text" id="nombre-contacto" placeholder="Tu nombre">
+    <textarea id="mensaje-contacto" placeholder="Escribí tu pregunta..."></textarea>
+
+    <button id="enviar-contacto">Enviar</button>
+</div>
+<p id="respuesta-contacto"></p>
+
+<a href="#inicio" class="volver-arriba">Volver arriba ↑</a>
+
+</footer>
+
+    <script>
+    function mostrarInfo(habilidad) {
+
+        const info = document.getElementById("info-habilidad");
+
+        if (habilidad === "html") {
+            info.textContent = "HTML: se utiliza para crear la estructura de una página web.";
+        }
+
+        else if (habilidad === "css") {
+            info.textContent = "CSS: permite diseñar y dar estilo a las páginas web.";
+        }
+
+        else if (habilidad === "javascript") {
+            info.textContent = "JavaScript: añade interactividad y funciones a las páginas web.";
+        }
+
+        else if (habilidad === "python") {
+            info.textContent = "Python: lenguaje de programación utilizado para crear aplicaciones y automatizar tareas.";
+        }
+    }
+</script>
+
+<script>
+    const menu = document.getElementById("menu-lateral");
+    const botonMenu = document.getElementById("menu-toggle");
+    const botonTema = document.getElementById("tema");
+
+    botonMenu.addEventListener("click", () => {
+        menu.classList.toggle("abierto");
+
+        botonMenu.textContent = menu.classList.contains("abierto")
+            ? "✕"
+            : "";
+    });
+
+    botonTema.addEventListener("click", () => {
+        document.body.classList.toggle("claro");
+
+        botonTema.textContent = document.body.classList.contains("claro")
+            ? "🌙 Cambiar tema"
+            : "☀️ Cambiar tema";
+    });
+
+    const botonTerminal = document.getElementById("ir-terminal");
+const terminalMenu = document.getElementById("terminal-menu");
+
+botonTerminal.addEventListener("click", () => {
+    terminalMenu.classList.toggle("visible");
+});
+const comandoInput = document.getElementById("terminal-comando");
+const terminalSalida = document.getElementById("terminal-salida");
+const botonEjecutar = document.getElementById("terminal-ejecutar");
+
+function ejecutarComando() {
+    const comando = comandoInput.value.toLowerCase().trim();
+
+    if (comando === "") return;
+
+    let respuesta = "";
+
+    switch (comando) {
+        case "help":
+            respuesta = "Comandos disponibles: help, about, skills, projects, clear";
+            break;
+
+        case "about":
+            respuesta = "Soy Jahaziel, un estudiante interesado en programación y tecnología.";
+            break;
+
+        case "skills":
+            respuesta = "Mis habilidades: HTML, CSS, JavaScript y Python.";
+            break;
+
+        case "projects":
+            respuesta = "Mis proyectos: Mini Quiz y Adivina el número.";
+            break;
+
+        case "clear":
+            terminalSalida.textContent = "";
+            comandoInput.value = "";
+            return;
+
+        default:
+            respuesta = "Comando no reconocido. Escribí help para ver los comandos.";
+    }
+
+    terminalSalida.innerHTML += `<p><span style="color:#60a5fa;">visitor@portfolio:~$</span> ${comando}</p>`;
+    terminalSalida.innerHTML += `<p>${respuesta}</p>`;
+
+    comandoInput.value = "";
+    terminalSalida.scrollTop = terminalSalida.scrollHeight;
+}
+
+botonEjecutar.addEventListener("click", ejecutarComando);
+
+comandoInput.addEventListener("keydown", (event) => {
+    if (event.key === "Enter") {
+        ejecutarComando();
+    }
+});
+const elementos = document.querySelectorAll(
+    "#inicio, #sobre-mi, #proyectos, #habilidades"
+);
+
+elementos.forEach(elemento => {
+    elemento.classList.add("animacion");
+});
+
+const observador = new IntersectionObserver((entradas) => {
+    entradas.forEach(entrada => {
+        if (entrada.isIntersecting) {
+            entrada.target.classList.add("visible");
+
+            if (entrada.target.id === "habilidades") {
+                entrada.target.classList.add("animar-barras");
+                observador.unobserve(entrada.target);
+            }
+        }
+    });
+}, {
+    threshold: 0.15
+});
+
+elementos.forEach(elemento => observador.observe(elemento));
+
+const botonContacto = document.getElementById("abrir-contacto");
+const formularioContacto = document.getElementById("formulario-contacto");
+
+botonContacto.addEventListener("click", () => {
+    formularioContacto.classList.toggle("visible");
+});
+
+const botonEnviar = document.getElementById("enviar-contacto");
+const respuestaContacto = document.getElementById("respuesta-contacto");
+
+botonEnviar.addEventListener("click", () => {
+    const nombre = document.getElementById("nombre-contacto").value.trim();
+    const mensaje = document.getElementById("mensaje-contacto").value.trim();
+
+    if (nombre === "" || mensaje === "") {
+        respuestaContacto.textContent = "Completá todos los campos.";
+        return;
+    }
+
+    respuestaContacto.textContent = "¡Gracias por tu mensaje, " + nombre + "!";
+    setTimeout(() => {
+    respuestaContacto.classList.add("ocultar");
+
+    setTimeout(() => {
+        respuestaContacto.textContent = "";
+        respuestaContacto.classList.remove("ocultar");
+    }, 800);
+
+}, 3000);
+
+    formularioContacto.classList.remove("visible");
+
+    document.getElementById("nombre-contacto").value = "";
+    document.getElementById("mensaje-contacto").value = "";
+});
+</script>
+
+</body>
+</html>
