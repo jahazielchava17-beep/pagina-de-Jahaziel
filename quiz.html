@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Quiz</title>
+    <link rel="stylesheet" href="quiz.css">
+</head>
+<body>
+
+    <main class="quiz">
+        <span class="etiqueta">MINI QUIZ</span>
+
+        <h1>¿Cuánto sabés de programación?</h1>
+
+        <p>Poné a prueba tus conocimientos.</p>
+
+        <div id="contenido">
+            <h2 id="pregunta"></h2>
+            <div id="opciones"></div>
+            <p id="progreso"></p>
+        </div>
+
+        <p id="resultado"></p>
+
+        <button id="reiniciar" onclick="iniciarQuiz()" style="display:none;">
+            Volver a jugar
+        </button>
+
+        <a href="index.html">Volver al portafolio</a>
+    </main>
+
+    <script src="quiz.js"></script>
+</body>
+</html>

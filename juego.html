@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivina el número</title>
+    <link rel="stylesheet" href="juego.css">
+</head>
+<body>
+   
+
+    <main class="juego">
+        <div class="record">
+    Récord: <strong id="record">0</strong>
+</div>
+        <span class="etiqueta">MINI JUEGO</span>
+
+        <h1>Adivina el número</h1>
+
+        <p>Estoy pensando en un número del 1 al 20.</p>
+
+        <div class="intentos">
+            Intentos restantes: <strong id="intentos">5</strong>
+        </div>
+        <div class="puntuacion">
+    Puntuación: <strong id="puntos">0</strong>
+</div>
+
+
+        <input type="number" id="numero" min="1" max="20"
+            placeholder="Tu número">
+
+        <button onclick="comprobarNumero()">Comprobar</button>
+
+        <p id="mensaje"></p>
+
+        <button id="reiniciar" onclick="reiniciarJuego()">
+            Volver a jugar
+        </button>
+
+        <a href="index.html">Volver al portafolio</a>
+    </main>
+
+    <script src="juego.js"></script>
+</body>
+</html>
